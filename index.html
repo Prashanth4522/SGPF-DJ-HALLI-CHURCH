@@ -97,6 +97,7 @@
   <link rel="apple-touch-icon" href="./assets/favicon.png" />
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./assets/christmas-hero-2026.css" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-LT6CE5H0CX"></script>
   <script>
@@ -169,15 +170,44 @@
       </div>
     </div>
 
-    <!-- ═══════ HERO BANNER CAROUSEL ═══════ -->
-    <section id="top" class="hero-carousel" aria-label="Hero banner slideshow">
-      <div class="hero-carousel-viewport">
-        <div class="hero-carousel-track" id="heroCarouselTrack">
-          <!-- Populated dynamically from site-data.json -->
+    <div id="top">
+      <section id="christmas-hero" class="christmas-hero" aria-labelledby="christmas-hero-title"
+        data-end="2026-12-26T00:00:00+05:30">
+        <div class="christmas-hero__brand">
+          <img src="./assets/logo.png" width="1920" height="1080" alt="Shekinah Gospel Prayer Fellowship" />
         </div>
-      </div>
-      <div class="hero-carousel-dots" id="heroCarouselDots"></div>
-    </section>
+        <div class="christmas-hero__scene">
+          <img class="christmas-hero__art" src="./assets/christmas-hero-2026.svg" width="620" height="390" alt="" />
+          <h1 id="christmas-hero-title" class="christmas-hero__title">Christmas <span>Worship Service</span></h1>
+        </div>
+        <div class="christmas-hero__details">
+          <p class="christmas-hero__date"><time datetime="2026-12-25T08:30:00+05:30">25 December 2026</time> · 8:30–10:30 AM</p>
+          <p>With Pastor Joyson Dayalan</p>
+          <p class="christmas-hero__address">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=N+K+Palace+%26+Convention+Center%2C+48+Shampura+Main+Road%2C+R.+T.+Nagar%2C+Bengaluru" target="_blank" rel="noopener noreferrer">
+              <strong>N K Palace &amp; Convention Center</strong>
+              <span>48 Shampura Main Road, R. T. Nagar, Bengaluru</span>
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ═══════ HERO BANNER CAROUSEL ═══════ -->
+      <section class="hero-carousel" aria-label="Hero banner slideshow">
+        <div class="hero-carousel-viewport">
+          <div class="hero-carousel-track" id="heroCarouselTrack">
+            <!-- Populated dynamically from site-data.json -->
+          </div>
+        </div>
+        <div class="hero-carousel-dots" id="heroCarouselDots"></div>
+      </section>
+      <script>
+        (() => {
+          const banner = document.getElementById("christmas-hero");
+          if (Date.now() >= Date.parse(banner.dataset.end)) banner.hidden = true;
+        })();
+      </script>
+    </div>
 
     <!-- ═══════ FEATURED SERMON PLAYER (BENEATH HERO) ═══════ -->
     <section id="featured-player" class="section section-featured-player reveal">

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 390" fill="none">
+  <defs>
+    <linearGradient id="arc" x1="310" y1="46" x2="310" y2="365" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b8c3bf" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#668d9d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="20" y1="5" x2="536" y2="389" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b49760"/>
+      <stop offset="1" stop-color="#77643b"/>
+    </linearGradient>
+    <pattern id="small-windows" width="13" height="26" patternUnits="userSpaceOnUse">
+      <path d="M3 6h5v8H3zM3 20h5v5H3z" fill="#f1e9d9"/>
+    </pattern>
+    <g id="palm" fill="url(#gold)">
+      <path d="M-2 30 0 0l3 30zM1 2C-6-4-10 0-14 8c5-3 8-4 15-4C-5 7-7 12-6 17L2 5c6 1 10 4 13 8-1-8-5-11-13-11 5-3 9-3 13-3C9-6 5-4 1 2-1-3-6-4-10-3-7-1-4 0 1 2Z"/>
+    </g>
+  </defs>
+  <path d="M48 366a262 262 0 1 1 524 0" stroke="url(#arc)" stroke-width="20"/>
+  <path d="m310 7 7 40 13-9-7 14 24 5-24 6 7 14-13-9-7 42-7-42-13 9 7-14-24-6 24-5-7-14 13 9Z" fill="url(#gold)"/>
+  <g fill="url(#gold)">
+    <use href="#palm" transform="translate(30 348) scale(.8)"/>
+    <use href="#palm" transform="translate(73 340)"/>
+    <use href="#palm" transform="translate(127 342) scale(.9)"/>
+    <use href="#palm" transform="translate(247 345) scale(.85)"/>
+    <use href="#palm" transform="translate(281 339)"/>
+    <use href="#palm" transform="translate(305 344) scale(.82)"/>
+    <use href="#palm" transform="translate(384 342) scale(.9)"/>
+    <use href="#palm" transform="translate(500 342) scale(.95)"/>
+    <use href="#palm" transform="translate(575 340)"/>
+    <use href="#palm" transform="translate(596 344) scale(.85)"/>
+    <path d="M22 366h576v24H22zM48 352h51v17H48zM57 352a16 16 0 0 1 32 0zM101 355h23v15h-23zM142 367v-29h7v-4h7v4h8v-4h7v4h8v-4h8v4h6v29zM197 367v-19h18v19zM220 367v-32h39v32zM221 335a19 19 0 0 1 38 0zM266 367v-15h22v15zM314 367v-28h6v-4h8v4h7v-4h8v4h8v-4h7v4h7v28zM371 367v-15h12v15zM395 367v-30h32v30zM395 337a16 16 0 0 1 32 0zM430 367v-21h23v-5h17v26zM462 365v-41h30v41zM512 367v-31h42v31zM515 336a18 18 0 0 1 36 0zM558 367v-19h20v19z"/>
+  </g>
+  <g fill="url(#small-windows)">
+    <path d="M60 349h27v10H60zM148 342h40v20h-40zM223 337h34v21h-34zM318 343h43v21h-43zM397 343h29v19h-29zM466 328h22v23h-22zM517 337h32v25h-32z"/>
+  </g>
+</svg>
