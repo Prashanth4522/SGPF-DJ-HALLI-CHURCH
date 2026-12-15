@@ -14,7 +14,7 @@
     }
   ],
   "announcement": {
-    "enabled": true,
+    "enabled": false,
     "eyebrow": "Important Announcement",
     "title": "36th Anniversary Celebration",
     "copy": "Join us from Sep 21st to Sep 27th, 2026. Morning prayer at 11:00 AM and evening prayer at 7:00 PM.",
@@ -74,13 +74,21 @@
   ],
   "events": [
     {
-      "title": "36th Anniversary Celebration",
-      "date": "2026-09-21",
-      "time": "11:00 AM and 7:00 PM",
-      "location": "DJ Halli, Bengaluru",
-      "description": "From Sep 21 to Sep 27, 2026, with morning prayer at 11:00 AM and evening prayer at 7:00 PM.",
-      "displayLine": "Sep 21st-27th, 2026 - Morning 11:00 AM & Evening 7:00 PM - DJ Halli, Bengaluru",
-      "posterImage": "/assets/uploads/WhatsApp Image 2026-09-16 at 12.12.49 AM.jpeg",
+      "title": "Christmas Service",
+      "date": "2026-12-25",
+      "time": "8:30–10:30 AM",
+      "location": "N K Palace & Convention Center, 48 Shampura Main Road, R. T. Nagar, Bengaluru",
+      "displayLine": "N K Palace & Convention Center, 48 Shampura Main Road, R. T. Nagar, Bengaluru",
+      "directions": true,
+      "featured": true
+    },
+    {
+      "title": "New Year Service",
+      "date": "2026-12-31",
+      "time": "10:00 PM onwards",
+      "location": "CMA Grand Convention & Wedding Hall, 19th Bazar Street, Arabic College Main Road, Bengaluru",
+      "displayLine": "CMA Grand Convention & Wedding Hall, 19th Bazar Street, Arabic College Main Road, Bengaluru",
+      "directions": true,
       "featured": true
     }
   ],

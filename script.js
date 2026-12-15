@@ -221,7 +221,7 @@
     cancelBtn?.addEventListener("click", closeAnnouncement);
     goEventsBtn?.addEventListener("click", () => {
       closeAnnouncement();
-      const target = document.querySelector("#events-poster") || document.querySelector("#events");
+      const target = document.querySelector("#events-poster:not([hidden])") || document.querySelector("#events");
       if (target) { if (lenisInstance) lenisInstance.scrollTo(target,{offset:-80}); else target.scrollIntoView({behavior:"smooth"}); }
     });
   } else if (fastingModal) {
@@ -280,6 +280,18 @@
             <p class="event-meta">${escapeHtml(ev.displayLine || when.long)}</p>
             ${ev.description ? `<p class="event-description">${escapeHtml(ev.description)}</p>` : ""}
           </div>`;
+        if (ev.location && ev.directions === true) {
+          const directions = document.createElement("a");
+          const mapsUrl = new URL("https://www.google.com/maps/search/");
+          mapsUrl.search = new URLSearchParams({ api: "1", query: ev.location }).toString();
+          directions.href = mapsUrl.toString();
+          directions.className = "btn btn-ghost";
+          directions.target = "_blank";
+          directions.rel = "noopener noreferrer";
+          directions.textContent = "Get directions";
+          directions.setAttribute("aria-label", `Get directions to ${ev.title || "this event"}`);
+          card.lastElementChild.appendChild(directions);
+        }
         eventsList.appendChild(card);
         observer.observe(card);
       });
@@ -288,10 +300,14 @@
 
   const eventsPosterImg = $(".events-poster-img");
   if (eventsPosterImg) {
-    const featuredPoster = events.find(ev => ev?.featured && ev.posterImage)?.posterImage;
-    const posterSource = announcement.image || featuredPoster;
-    if (posterSource) eventsPosterImg.src = normalizeAssetPath(posterSource);
-    if (announcement.title) eventsPosterImg.alt = `${announcement.title} event poster`;
+    const featuredEvent = events.find(ev => ev?.featured && ev.posterImage);
+    const announcementPoster = announcement.enabled !== false && announcement.image;
+    const posterSource = announcementPoster || featuredEvent?.posterImage;
+    if (posterSource) {
+      eventsPosterImg.src = normalizeAssetPath(posterSource);
+      eventsPosterImg.alt = `${(announcementPoster ? announcement.title : featuredEvent?.title) || "Featured"} event poster`;
+      eventsPosterImg.closest(".events-poster-card")?.removeAttribute("hidden");
+    }
   }
 
   // ── Sermons ───────────────────────────────────────────────────
