@@ -639,6 +639,11 @@ body.announcement-open {
   object-position: center;
 }
 
+/* Keep the supplied holiday poster's service details visible at every viewport. */
+.hero-carousel-slide img[src$="/christmas-new-year-2026-2027.jpeg"] {
+  object-fit: contain;
+}
+
 /* Dot indicators */
 .hero-carousel-dots {
   position: absolute;

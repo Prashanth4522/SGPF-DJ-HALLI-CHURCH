@@ -91,7 +91,9 @@
   if (mapsEmbed && contact.mapsEmbedUrl) mapsEmbed.src = contact.mapsEmbedUrl;
 
   // ── Hero Banner Carousel ─────────────────────────────────────
-  const heroBanners = Array.isArray(site.heroBanners) ? site.heroBanners : [];
+  const heroBanners = Array.isArray(site.heroBanners)
+    ? site.heroBanners.filter(banner => !banner.expiresAt || Date.now() < Date.parse(banner.expiresAt))
+    : [];
   const carouselTrack = $('#heroCarouselTrack');
   const carouselDots = $('#heroCarouselDots');
 

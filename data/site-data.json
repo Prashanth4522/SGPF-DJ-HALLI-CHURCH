@@ -3,6 +3,12 @@
   "cityLine": "DJ Halli, Bengaluru",
   "heroBanners": [
     {
+      "image": "/assets/uploads/christmas-new-year-2026-2027.jpeg",
+      "alt": "Christmas and New Year services at SGPF DJ Halli Church: December 25, 8:30–10:30 AM at N K Palace; December 31, 10 PM onwards at CMA Grand. View Events for details and directions.",
+      "link": "events",
+      "expiresAt": "2027-01-02T00:00:00+05:30"
+    },
+    {
       "image": "/assets/uploads/WhatsApp Image 2026-09-15 at 11.32.51 PM.jpeg",
       "alt": "SGPF DJ Halli Church - Welcome",
       "link": "https://sgpfdjhalli.com/events"
