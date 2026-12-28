@@ -6,7 +6,7 @@
       "image": "/assets/uploads/christmas-new-year-2026-2027.jpeg",
       "alt": "Christmas and New Year services at SGPF DJ Halli Church: December 25, 8:30–10:30 AM at N K Palace; December 31, 10 PM onwards at CMA Grand. View Events for details and directions.",
       "link": "events",
-      "expiresAt": "2027-01-02T00:00:00+05:30"
+      "expiresAt": "2026-12-28T11:52:00+05:30"
     },
     {
       "image": "/assets/uploads/WhatsApp Image 2026-09-15 at 11.32.51 PM.jpeg",
@@ -80,18 +80,39 @@
   ],
   "events": [
     {
-      "title": "Christmas Service",
-      "date": "2026-12-25",
-      "time": "8:30–10:30 AM",
-      "location": "N K Palace & Convention Center, 48 Shampura Main Road, R. T. Nagar, Bengaluru",
-      "displayLine": "N K Palace & Convention Center, 48 Shampura Main Road, R. T. Nagar, Bengaluru",
+      "title": "Thanksgiving Fasting Prayer",
+      "date": "2026-12-28",
+      "time": "11:30 AM & 7:00 PM",
+      "location": "SGPF DJ Halli Church, DJ Halli, Bengaluru, Karnataka",
+      "displayLine": "SGPF DJ Halli Church, Bengaluru",
+      "description": "With Pastor Franklin",
+      "directions": true,
+      "featured": true
+    },
+    {
+      "title": "Thanksgiving Fasting Prayer",
+      "date": "2026-12-29",
+      "time": "11:30 AM & 7:00 PM",
+      "location": "SGPF DJ Halli Church, DJ Halli, Bengaluru, Karnataka",
+      "displayLine": "SGPF DJ Halli Church, Bengaluru",
+      "description": "With Pastor Franklin",
+      "directions": true,
+      "featured": true
+    },
+    {
+      "title": "Thanksgiving Fasting Prayer",
+      "date": "2026-12-31",
+      "time": "11:30 AM",
+      "location": "SGPF DJ Halli Church, DJ Halli, Bengaluru, Karnataka",
+      "displayLine": "SGPF DJ Halli Church, Bengaluru",
+      "description": "With Pastor Franklin",
       "directions": true,
       "featured": true
     },
     {
       "title": "New Year Service",
       "date": "2026-12-31",
-      "time": "10:00 PM onwards",
+      "time": "9:00 PM onwards",
       "location": "CMA Grand Convention & Wedding Hall, 19th Bazar Street, Arabic College Main Road, Bengaluru",
       "displayLine": "CMA Grand Convention & Wedding Hall, 19th Bazar Street, Arabic College Main Road, Bengaluru",
       "directions": true,
