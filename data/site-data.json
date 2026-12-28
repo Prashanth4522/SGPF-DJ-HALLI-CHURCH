@@ -236,6 +236,30 @@
   ],
   "gallery": [
     {
+      "src": "./assets/gallery/worship-congregation-01.jpeg",
+      "alt": "Congregation with raised hands during worship",
+      "caption": "Congregation in worship",
+      "category": "Worship"
+    },
+    {
+      "src": "./assets/gallery/church-gathering-01.jpeg",
+      "alt": "Wide view of a church gathering",
+      "caption": "Church gathering",
+      "category": "Fellowship"
+    },
+    {
+      "src": "./assets/gallery/church-message-01.jpeg",
+      "alt": "Preacher speaking on stage at a church service",
+      "caption": "The Word of God",
+      "category": "Worship"
+    },
+    {
+      "src": "./assets/gallery/worship-congregation-02.jpeg",
+      "alt": "Congregation singing and clapping during worship",
+      "caption": "Worship together",
+      "category": "Worship"
+    },
+    {
       "src": "./assets/gallery/sample-1.svg",
       "alt": "SGPF DJ Halli Church gathering",
       "caption": "Church gathering",
