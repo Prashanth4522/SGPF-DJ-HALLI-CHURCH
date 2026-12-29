@@ -525,6 +525,48 @@ body.modal-open main>*:not(.poster-modal) {
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.58);
 }
 
+.announcement-modal-card.has-image {
+  width: min(100%, 760px);
+  max-height: calc(100vh - 40px);
+  max-height: calc(100dvh - 40px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: clamp(14px, 3vw, 24px);
+  background: #140a07;
+  border: 1px solid rgba(211, 157, 115, 0.45);
+}
+
+.announcement-modal-image[hidden] {
+  display: none;
+}
+
+.announcement-modal-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  margin: 0 0 14px;
+}
+
+.announcement-modal-card.has-image .announcement-modal-copy {
+  margin-bottom: 14px;
+  font-size: clamp(0.85rem, 2vw, 1rem);
+}
+
+.announcement-modal-card.has-image .btn-primary {
+  background: #f2d4b8;
+  color: #1c100b;
+  -webkit-text-fill-color: #1c100b;
+  border-color: #f2d4b8;
+}
+
+.announcement-modal-actions a:focus-visible,
+.announcement-modal-actions button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
 .announcement-modal-eyebrow {
   margin: 0 0 8px;
   font-size: 11px;

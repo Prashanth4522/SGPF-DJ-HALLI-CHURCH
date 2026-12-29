@@ -96,7 +96,7 @@
   <link rel="icon" href="./assets/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="./assets/favicon.png" />
   <link rel="manifest" href="./manifest.webmanifest" />
-  <link rel="stylesheet" href="./styles.css?v=20261229-newyear" />
+  <link rel="stylesheet" href="./styles.css?v=20261229-newyear-popup" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-LT6CE5H0CX"></script>
   <script>
@@ -155,16 +155,16 @@
     </div>
 
     <div class="announcement-modal" id="fastingPrayerAnnouncement" role="dialog" aria-modal="true"
-      aria-labelledby="fastingPrayerTitle" hidden>
-      <div class="announcement-modal-backdrop"></div>
+      aria-labelledby="fastingPrayerTitle" aria-describedby="announcementModalCopy" hidden>
+      <div class="announcement-modal-backdrop" data-close-announcement></div>
       <div class="announcement-modal-card">
         <p class="announcement-modal-eyebrow">Important Announcement</p>
-        <h3 id="fastingPrayerTitle">21 Days Fasting Prayer</h3>
-        <p class="announcement-modal-copy">Join us from May 4th to May 24th, 2026. Morning prayer at 11:00 AM and
-          evening prayer at 7:00 PM.</p>
+        <h3 id="fastingPrayerTitle">Church Announcement</h3>
+        <img class="announcement-modal-image" alt="" decoding="async" hidden />
+        <p class="announcement-modal-copy" id="announcementModalCopy"></p>
         <div class="announcement-modal-actions">
-          <button type="button" class="btn btn-primary" id="announcementGoEventsBtn">Go to Events</button>
-          <button type="button" class="btn announcement-cancel-btn" id="announcementCancelBtn">Cancel</button>
+          <a class="btn btn-primary" id="announcementGoEventsBtn" href="events">Go to Events</a>
+          <button type="button" class="btn announcement-cancel-btn" id="announcementCancelBtn">Close</button>
         </div>
       </div>
     </div>
@@ -505,7 +505,7 @@
   </a>
 
   <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
-  <script src="./script.js?v=20261223-holiday"></script>
+  <script src="./script.js?v=20261229-newyear-popup"></script>
 </body>
 
 </html>

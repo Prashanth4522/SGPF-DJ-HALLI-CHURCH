@@ -4,8 +4,8 @@
   "heroBanners": [
     {
       "image": "/assets/uploads/new-year-service-2027.jpeg",
-      "alt": "New Year Service: 2027 Year of Greater Things, with Pastor Joyson Dayalan. 31 December 2026, 8:30 PM onwards at CMA Grand Hall, Bengaluru. View Events for directions.",
-      "link": "events",
+      "alt": "New Year Service: 2027 Year of Greater Things, with Pastor Joyson Dayalan. 31 December 2026, 8:30 PM onwards at CMA Grand Hall, Bengaluru. Open CMA Grand Hall in Google Maps.",
+      "link": "https://maps.app.goo.gl/ZDuwSZhJLPkErNuC9?g_st=ic",
       "expiresAt": "2027-01-02T00:00:00+05:30"
     },
     {
@@ -300,5 +300,17 @@
       "category": "Community",
       "year": "2026"
     }
-  ]
+  ],
+  "newYearPopup": {
+    "enabled": true,
+    "title": "New Year Service 2027",
+    "eyebrow": "You're invited",
+    "copy": "31 December 2026 • 8:30 PM onwards • CMA Grand Hall, Bengaluru",
+    "image": "/assets/uploads/new-year-service-2027.jpeg",
+    "imageAlt": "2027 Year of Greater Things, with Pastor Joyson Dayalan",
+    "buttonLabel": "Get Directions",
+    "link": "https://maps.app.goo.gl/ZDuwSZhJLPkErNuC9?g_st=ic",
+    "delayMs": 3500,
+    "expiresAt": "2027-01-02T00:00:00+05:30"
+  }
 }

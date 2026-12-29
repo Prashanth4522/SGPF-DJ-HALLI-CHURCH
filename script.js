@@ -198,33 +198,91 @@
   const goEventsBtn = $("#announcementGoEventsBtn");
   const shownKey = "sgpfFastingPrayerAnnouncementShown";
   const announcement = site.announcement || {};
+  const newYearPopup = site.newYearPopup;
+  const isActive = popup => popup?.enabled === true &&
+    (!popup.expiresAt || Date.now() < Date.parse(popup.expiresAt));
+  const showNewYear = isActive(newYearPopup);
+  const popup = showNewYear ? newYearPopup : announcement;
+  let previousFocus = null;
 
   const closeAnnouncement = () => {
-    fastingModal?.setAttribute("hidden","");
+    if (!fastingModal || fastingModal.hasAttribute("hidden")) return;
+    fastingModal.setAttribute("hidden", "");
+    document.documentElement.classList.remove("announcement-open");
+    document.body.classList.remove("announcement-open");
     if (lenisInstance) lenisInstance.start();
+    if (previousFocus instanceof HTMLElement && previousFocus.isConnected) {
+      previousFocus.focus({ preventScroll: true });
+    }
   };
   const openAnnouncement = () => {
-    fastingModal?.removeAttribute("hidden");
+    if (!fastingModal || (showNewYear && !isActive(newYearPopup))) return;
+    if (document.querySelector("#weeklyPosterModal:not([hidden])")) return;
+    previousFocus = document.activeElement;
+    fastingModal.removeAttribute("hidden");
+    document.documentElement.classList.add("announcement-open");
+    document.body.classList.add("announcement-open");
     if (lenisInstance) lenisInstance.stop();
+    cancelBtn?.focus({ preventScroll: true });
   };
 
-  if (fastingModal && announcement.enabled !== false) {
+  if (fastingModal && (showNewYear || announcement.enabled === true)) {
     const announcementEyebrow = $(".announcement-modal-eyebrow", fastingModal);
     const announcementTitle = $("#fastingPrayerTitle");
     const announcementCopy = $(".announcement-modal-copy", fastingModal);
-    if (announcementEyebrow && announcement.eyebrow) announcementEyebrow.textContent = announcement.eyebrow;
-    if (announcementTitle && announcement.title) announcementTitle.textContent = announcement.title;
-    if (announcementCopy && announcement.copy) announcementCopy.textContent = announcement.copy;
-    if (goEventsBtn && announcement.buttonLabel) goEventsBtn.textContent = announcement.buttonLabel;
-
-    if (!localStorage.getItem(shownKey)) {
-      window.setTimeout(() => { openAnnouncement(); localStorage.setItem(shownKey,"1"); }, 5000);
+    const popupImage = $(".announcement-modal-image", fastingModal);
+    const popupCard = $(".announcement-modal-card", fastingModal);
+    if (announcementEyebrow && popup.eyebrow) announcementEyebrow.textContent = popup.eyebrow;
+    if (announcementTitle && popup.title) announcementTitle.textContent = popup.title;
+    if (announcementCopy && popup.copy) announcementCopy.textContent = popup.copy;
+    if (goEventsBtn && popup.buttonLabel) goEventsBtn.textContent = popup.buttonLabel;
+    if (showNewYear && popup.image && popupImage) {
+      popupImage.src = normalizeAssetPath(popup.image);
+      popupImage.alt = popup.imageAlt || popup.title;
+      popupImage.removeAttribute("hidden");
+      popupCard?.classList.add("has-image");
+      goEventsBtn?.setAttribute("href", popup.link);
     }
+
+    // New Year invitation appears once per fresh homepage load, independently of old storage keys.
+    if (showNewYear) {
+      const delay = Number(popup.delayMs) || 3500;
+      window.setTimeout(openAnnouncement, Math.max(0, delay - performance.now()));
+    } else {
+      let seen = false;
+      try { seen = !!localStorage.getItem(shownKey); } catch {}
+      if (!seen) {
+        window.setTimeout(() => {
+          openAnnouncement();
+          try { localStorage.setItem(shownKey, "1"); } catch {}
+        }, 5000);
+      }
+    }
+
     cancelBtn?.addEventListener("click", closeAnnouncement);
-    goEventsBtn?.addEventListener("click", () => {
+    fastingModal.addEventListener("click", e => {
+      if (e.target instanceof Element && e.target.matches("[data-close-announcement]")) closeAnnouncement();
+    });
+    goEventsBtn?.addEventListener("click", e => {
       closeAnnouncement();
+      if (showNewYear && popup.link) return; // Allow normal navigation to the exact venue pin.
+      e.preventDefault();
       const target = document.querySelector("#events-poster:not([hidden])") || document.querySelector("#events");
       if (target) { if (lenisInstance) lenisInstance.scrollTo(target,{offset:-80}); else target.scrollIntoView({behavior:"smooth"}); }
+    });
+    document.addEventListener("keydown", e => {
+      if (fastingModal.hasAttribute("hidden")) return;
+      if (e.key === "Escape") { e.preventDefault(); closeAnnouncement(); }
+      if (e.key === "Tab") {
+        const focusable = $$("a[href], button:not([disabled])", fastingModal);
+        const first = focusable[0], last = focusable[focusable.length - 1];
+        if (!first || !last) return;
+        if (!fastingModal.contains(document.activeElement) || (e.shiftKey && document.activeElement === first)) {
+          e.preventDefault(); last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault(); first.focus();
+        }
+      }
     });
   } else if (fastingModal) {
     fastingModal.setAttribute("hidden", "");
