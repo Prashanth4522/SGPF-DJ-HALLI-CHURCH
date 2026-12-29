@@ -549,6 +549,10 @@ body.modal-open main>*:not(.poster-modal) {
   margin: 0 0 14px;
 }
 
+.announcement-modal-card.has-image .announcement-modal-eyebrow {
+  color: #f2d4b8;
+}
+
 .announcement-modal-card.has-image .announcement-modal-copy {
   margin-bottom: 14px;
   font-size: clamp(0.85rem, 2vw, 1rem);
