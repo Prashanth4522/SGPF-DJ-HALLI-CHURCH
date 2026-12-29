@@ -640,8 +640,12 @@ body.announcement-open {
 }
 
 /* Keep the supplied holiday poster's service details visible at every viewport. */
-.hero-carousel-slide img[src$="/christmas-new-year-2026-2027.jpeg"] {
+.hero-carousel-slide img[src$="/christmas-new-year-2026-2027.jpeg"],
+.hero-carousel-slide img[src$="/new-year-service-2027.jpeg"] {
   object-fit: contain;
+}
+.hero-carousel-slide img[src$="/new-year-service-2027.jpeg"] {
+  background-color: #110805;
 }
 
 /* Dot indicators */

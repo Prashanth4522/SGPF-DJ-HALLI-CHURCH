@@ -3,6 +3,12 @@
   "cityLine": "DJ Halli, Bengaluru",
   "heroBanners": [
     {
+      "image": "/assets/uploads/new-year-service-2027.jpeg",
+      "alt": "New Year Service: 2027 Year of Greater Things, with Pastor Joyson Dayalan. 31 December 2026, 8:30 PM onwards at CMA Grand Hall, Bengaluru. View Events for directions.",
+      "link": "events",
+      "expiresAt": "2027-01-02T00:00:00+05:30"
+    },
+    {
       "image": "/assets/uploads/christmas-new-year-2026-2027.jpeg",
       "alt": "Christmas and New Year services at SGPF DJ Halli Church: December 25, 8:30–10:30 AM at N K Palace; December 31, 10 PM onwards at CMA Grand. View Events for details and directions.",
       "link": "events",
