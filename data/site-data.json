@@ -15,11 +15,6 @@
       "expiresAt": "2026-12-28T11:52:00+05:30"
     },
     {
-      "image": "/assets/uploads/WhatsApp Image 2026-09-15 at 11.32.51 PM.jpeg",
-      "alt": "SGPF DJ Halli Church - Welcome",
-      "link": "https://sgpfdjhalli.com/events"
-    },
-    {
       "image": "/assets/uploads/WhatsApp Image 2026-09-16 at 12.09.02 AM.jpeg",
       "alt": "SGPF DJ Halli Church - Join Us",
       "link": "https://sgpfdjhalli.com/events"
@@ -84,47 +79,7 @@
       "image": "./assets/uploads/pastor-joyson-sridhar-dayalan.jpeg"
     }
   ],
-  "events": [
-    {
-      "title": "Thanksgiving Fasting Prayer",
-      "date": "2026-12-29",
-      "time": "11:30 AM & 7:00 PM",
-      "location": "SGPF DJ Halli Church, DJ Halli, Bengaluru, Karnataka",
-      "displayLine": "SGPF DJ Halli Church, Bengaluru",
-      "description": "With Pastor Franklin",
-      "directions": true,
-      "featured": true
-    },
-    {
-      "title": "Thanksgiving Fasting Prayer",
-      "date": "2026-12-30",
-      "time": "11:30 AM & 7:00 PM",
-      "location": "SGPF DJ Halli Church, DJ Halli, Bengaluru, Karnataka",
-      "displayLine": "SGPF DJ Halli Church, Bengaluru",
-      "description": "With Pastor Franklin",
-      "directions": true,
-      "featured": true
-    },
-    {
-      "title": "Thanksgiving Fasting Prayer",
-      "date": "2026-12-31",
-      "time": "11:30 AM",
-      "location": "SGPF DJ Halli Church, DJ Halli, Bengaluru, Karnataka",
-      "displayLine": "SGPF DJ Halli Church, Bengaluru",
-      "description": "With Pastor Franklin",
-      "directions": true,
-      "featured": true
-    },
-    {
-      "title": "New Year Service",
-      "date": "2026-12-31",
-      "time": "8:30 PM onwards",
-      "location": "CMA Grand Convention & Wedding Hall, 19th Bazar Street, Arabic College Main Road, Bengaluru",
-      "displayLine": "CMA Grand Convention & Wedding Hall, 19th Bazar Street, Arabic College Main Road, Bengaluru",
-      "directions": true,
-      "featured": true
-    }
-  ],
+  "events": [],
   "sermons": [
     {
       "title": "Sunday Worship & Sermon",
